@@ -1,0 +1,24 @@
+{
+  "checks_passed": 18,
+  "users": 80000,
+  "sessions": 193269,
+  "events": 913788,
+  "checkouts": 25690,
+  "payments": 16879,
+  "orders": 14895,
+  "seed": 42,
+  "formats": {
+    "users": ".csv + .parquet",
+    "stores": ".csv + .parquet",
+    "products": ".csv + .parquet",
+    "sessions": ".csv + .parquet",
+    "events": ".csv + .parquet",
+    "searches": ".csv + .parquet",
+    "checkout_attempts": ".csv + .parquet",
+    "payment_attempts": ".csv + .parquet",
+    "orders": ".csv + .parquet",
+    "order_items": ".csv + .parquet",
+    "order_status_history": ".csv + .parquet",
+    "experiment_assignments": ".csv + .parquet"
+  }
+}

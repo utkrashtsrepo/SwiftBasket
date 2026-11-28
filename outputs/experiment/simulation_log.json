@@ -1,0 +1,34 @@
+{
+  "data_label": "SIMULATED-EXPERIMENT (not real user behaviour)",
+  "scenario": "base",
+  "effect_scale": 1.0,
+  "schema": "sim",
+  "experiment_id": "smart_recs_v1",
+  "window": [
+    "2026-08-08",
+    "2026-08-21"
+  ],
+  "replayed_history_window": [
+    "2026-07-18",
+    "2026-08-01"
+  ],
+  "assigned_users": 9054,
+  "assigned_by_variant": {
+    "control": 4593,
+    "treatment": 4461
+  },
+  "injected_effects_log": {
+    "home_clicks": 371,
+    "home_rec_adds": 259,
+    "new_carts_from_home_list": 192,
+    "home_direct_adds": 95,
+    "orders_created_by_treatment": 175,
+    "existing_orders_with_added_items": 45,
+    "module_view_events_dropped": 60,
+    "cart_rec_adds": 124,
+    "blocked_carts_now_above_minimum": 96,
+    "blocked_carts_rescued_to_order": 82,
+    "duplicate_click_events_injected": 9
+  },
+  "note": "injected_effects_log is the ground truth of what the simulation changed. The analysis never reads it. Compare it with the analysis to check the analysis finds what was injected."
+}

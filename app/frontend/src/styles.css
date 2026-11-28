@@ -1,0 +1,62 @@
+:root {
+  --green: #0c831f;
+  --green-dark: #086316;
+  --ink: #1c1c1c;
+  --muted: #6b6b6b;
+  --line: #e8e8e8;
+  --bg: #f6f7f6;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button { font: inherit; cursor: pointer; }
+h1 { font-size: 1.3rem; margin: 0.6rem 0; }
+h2 { font-size: 1rem; margin: 1rem 0 0.5rem; }
+.app { max-width: 480px; margin: 0 auto; min-height: 100vh; background: #fff; padding: 0 14px 90px; }
+.top { position: sticky; top: 0; background: #fff; display: flex; align-items: center; gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--line); z-index: 2; }
+.brand { background: none; border: 0; font-weight: 800; color: var(--green); font-size: 1.15rem; padding: 0; }
+.cart-btn { margin-left: auto; white-space: nowrap; background: var(--green); color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font-weight: 600; }
+.debug { background: #fff8e1; border: 1px solid #ffe08a; border-radius: 6px; padding: 6px 8px; margin: 8px 0; }
+.muted { color: var(--muted); }
+.small { font-size: 0.8rem; }
+.top .small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; min-width: 0; }
+.error { color: #b00020; }
+.link { background: none; border: 0; color: var(--green); padding: 0; text-decoration: underline; }
+.primary { background: var(--green); color: #fff; border: 0; border-radius: 8px; padding: 10px 16px; font-weight: 600; }
+.primary:disabled { background: #b7cdb9; cursor: not-allowed; }
+.wide { width: 100%; margin-top: 12px; padding: 14px; }
+.search input, .login input { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); margin-top: 10px; }
+.cats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.cats button { background: #eef7ef; border: 1px solid #d5ead8; border-radius: 10px; padding: 14px 10px; text-align: left; font-weight: 600; }
+.rail { margin-top: 6px; }
+.rail-row { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 6px; }
+.card { flex: 0 0 132px; border: 1px solid var(--line); border-radius: 10px; padding: 8px; display: flex; flex-direction: column; background: #fff; }
+.card-body { background: none; border: 0; padding: 0; text-align: left; flex: 1; }
+.thumb { height: 64px; border-radius: 8px; background: #eef7ef; color: var(--green); display: grid; place-items: center; font-weight: 800; font-size: 1.4rem; margin-bottom: 6px; }
+.thumb.big { height: 160px; font-size: 3rem; }
+.name { font-size: 0.82rem; line-height: 1.25; min-height: 2.5em; }
+.price { font-weight: 700; margin-top: 4px; }
+.price.big { font-size: 1.4rem; }
+.reason { font-size: 0.72rem; color: var(--green-dark); margin-top: 4px; }
+.add { margin-top: 6px; border: 1px solid var(--green); color: var(--green); background: #fff; border-radius: 6px; padding: 5px; font-weight: 700; }
+.skeleton { height: 190px; background: linear-gradient(90deg, #f0f0f0, #e6e6e6, #f0f0f0); background-size: 200% 100%; animation: shimmer 1.2s infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.grid .card { flex: none; }
+.line { display: grid; grid-template-columns: 1fr auto 60px; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 0.9rem; }
+.line span:last-child { text-align: right; }
+.qty { display: flex; align-items: center; gap: 8px; }
+.qty button { width: 26px; height: 26px; border-radius: 6px; border: 1px solid var(--green); background: #fff; color: var(--green); }
+.progress { margin: 12px 0; padding: 10px; background: #f3faf4; border-radius: 10px; }
+.progress p { margin: 6px 0 0; font-size: 0.85rem; font-weight: 600; }
+.bar { height: 8px; background: #dcebdd; border-radius: 99px; overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--green); transition: width 0.3s; }
+.bill div { display: flex; justify-content: space-between; padding: 3px 0; font-size: 0.9rem; }
+.bill .total { font-weight: 700; border-top: 1px solid var(--line); margin-top: 4px; padding-top: 6px; }
+.users { list-style: none; padding: 0; }
+.users button { width: 100%; text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 10px; margin-bottom: 6px; }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 8px 14px; border-radius: 8px; font-size: 0.85rem; }
+.admin select { padding: 4px; }
+.done { text-align: center; padding-top: 40px; }

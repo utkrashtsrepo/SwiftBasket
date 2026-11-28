@@ -1,0 +1,85 @@
+user_id,variant,assigned_day,exposed,user_type,city,channel,order_history,viewed,converted_24h,successful_orders,all_orders,failed_orders,returned_after_7d,mature_for_d7,ordered_in_28d_before
+2,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,False,False,0,0,0,False,False,False
+3,treatment,2026-11-28,True,returning,Mumbai,organic,0 prior orders,False,False,0,0,0,False,False,False
+4,treatment,2026-11-28,True,returning,Delhi NCR,meta_ads,1 prior order,False,False,0,0,0,False,False,False
+7,treatment,2026-11-28,True,returning,Delhi NCR,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+10,treatment,2026-11-28,True,returning,Hyderabad,affiliate,0 prior orders,False,False,0,0,0,False,False,False
+16,treatment,2026-11-28,True,returning,Delhi NCR,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+17,treatment,2026-11-28,True,returning,Pune,organic,1 prior order,False,False,0,0,0,False,False,False
+19,treatment,2026-11-28,True,returning,Delhi NCR,organic,1 prior order,False,False,0,0,0,False,False,False
+21,treatment,2026-11-28,True,returning,Hyderabad,referral,0 prior orders,False,False,0,0,0,False,False,False
+24,treatment,2026-11-28,True,returning,Bengaluru,referral,0 prior orders,False,False,0,0,0,False,False,False
+29,treatment,2026-11-28,True,returning,Bengaluru,organic,1 prior order,False,False,0,0,0,False,False,False
+31,treatment,2026-11-28,True,returning,Delhi NCR,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+32,treatment,2026-11-28,True,returning,Mumbai,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+33,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,False,False,0,0,0,False,False,False
+38,treatment,2026-11-28,True,returning,Mumbai,referral,0 prior orders,False,False,0,0,0,False,False,False
+40,treatment,2026-11-28,True,returning,Delhi NCR,organic,2+ prior orders,False,False,0,0,0,False,False,False
+41,treatment,2026-11-28,True,returning,Pune,affiliate,0 prior orders,False,False,0,0,0,False,False,False
+42,treatment,2026-11-28,True,returning,Hyderabad,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+44,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,False,False,0,0,0,False,False,False
+45,treatment,2026-11-28,True,returning,Hyderabad,affiliate,1 prior order,False,False,0,0,0,False,False,False
+49,treatment,2026-11-28,True,returning,Mumbai,organic,0 prior orders,False,False,0,0,0,False,False,False
+50,treatment,2026-11-28,True,returning,Bengaluru,meta_ads,1 prior order,False,False,0,0,0,False,False,False
+51,treatment,2026-11-28,True,returning,Bengaluru,organic,0 prior orders,False,False,0,0,0,False,False,False
+54,treatment,2026-11-28,True,returning,Delhi NCR,organic,0 prior orders,False,False,0,0,0,False,False,False
+58,treatment,2026-11-28,True,returning,Bengaluru,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+61,treatment,2026-11-28,True,returning,Hyderabad,referral,0 prior orders,False,False,0,0,0,False,False,False
+63,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,False,False,0,0,0,False,False,False
+65,treatment,2026-11-28,True,returning,Pune,referral,0 prior orders,False,False,0,0,0,False,False,False
+66,treatment,2026-11-28,True,returning,Hyderabad,google_ads,1 prior order,False,False,0,0,0,False,False,False
+69,treatment,2026-11-28,True,returning,Pune,organic,0 prior orders,False,False,0,0,0,False,False,False
+72,treatment,2026-11-28,True,returning,Bengaluru,organic,0 prior orders,False,False,0,0,0,False,False,False
+74,treatment,2026-11-28,True,returning,Hyderabad,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+75,treatment,2026-11-28,True,returning,Hyderabad,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+77,treatment,2026-11-28,True,returning,Mumbai,organic,0 prior orders,False,False,0,0,0,False,False,False
+78,treatment,2026-11-28,True,returning,Delhi NCR,referral,0 prior orders,False,False,0,0,0,False,False,False
+79,treatment,2026-11-28,True,returning,Pune,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+80,treatment,2026-11-28,True,returning,Bengaluru,referral,0 prior orders,False,False,0,0,0,False,False,False
+85,treatment,2026-11-28,True,returning,Delhi NCR,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+88,treatment,2026-11-28,True,returning,Mumbai,organic,0 prior orders,False,False,0,0,0,False,False,False
+89,treatment,2026-11-28,True,returning,Pune,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+92,treatment,2026-11-28,True,returning,Hyderabad,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+93,treatment,2026-11-28,True,returning,Pune,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+94,treatment,2026-11-28,True,returning,Delhi NCR,referral,0 prior orders,False,False,0,0,0,False,False,False
+95,treatment,2026-11-28,True,returning,Mumbai,google_ads,1 prior order,False,False,0,0,0,False,False,False
+97,treatment,2026-11-28,True,returning,Delhi NCR,organic,1 prior order,False,False,0,0,0,False,False,False
+101,treatment,2026-11-28,True,returning,Mumbai,organic,1 prior order,False,False,0,0,0,False,False,False
+102,treatment,2026-11-28,True,returning,Mumbai,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+104,treatment,2026-11-28,True,returning,Pune,affiliate,0 prior orders,False,False,0,0,0,False,False,False
+105,treatment,2026-11-28,True,returning,Delhi NCR,organic,0 prior orders,False,False,0,0,0,False,False,False
+106,treatment,2026-11-28,True,returning,Pune,affiliate,0 prior orders,False,False,0,0,0,False,False,False
+108,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,False,False,0,0,0,False,False,False
+109,treatment,2026-11-28,True,returning,Pune,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+121,treatment,2026-11-28,True,returning,Hyderabad,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+122,treatment,2026-11-28,True,returning,Mumbai,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+126,treatment,2026-11-28,True,returning,Mumbai,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+127,treatment,2026-11-28,True,returning,Bengaluru,affiliate,0 prior orders,False,False,0,0,0,False,False,False
+128,treatment,2026-11-28,True,returning,Delhi NCR,affiliate,0 prior orders,False,False,0,0,0,False,False,False
+131,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,False,False,0,0,0,False,False,False
+132,treatment,2026-11-28,True,returning,Pune,google_ads,0 prior orders,False,False,0,0,0,False,False,False
+136,treatment,2026-11-28,True,returning,Pune,organic,0 prior orders,False,False,0,0,0,False,False,False
+3547,treatment,2026-11-28,True,returning,Hyderabad,organic,0 prior orders,True,True,1,1,0,False,False,False
+3549,control,2026-11-28,True,returning,Mumbai,affiliate,0 prior orders,True,True,1,1,0,False,False,False
+3550,treatment,2026-11-28,True,returning,Hyderabad,affiliate,0 prior orders,False,False,1,1,0,False,False,False
+3551,treatment,2026-11-28,True,returning,Delhi NCR,referral,0 prior orders,False,False,1,1,0,False,False,False
+3552,treatment,2026-11-28,True,returning,Hyderabad,google_ads,0 prior orders,False,False,1,1,0,False,False,False
+3553,treatment,2026-11-28,True,returning,Bengaluru,organic,0 prior orders,False,False,1,1,0,False,False,False
+3554,treatment,2026-11-28,True,returning,Pune,google_ads,1 prior order,False,False,0,0,0,False,False,False
+3555,treatment,2026-11-28,True,returning,Delhi NCR,meta_ads,0 prior orders,True,True,1,1,0,False,False,False
+3556,treatment,2026-11-28,True,returning,Pune,meta_ads,0 prior orders,False,False,1,1,0,False,False,False
+3557,treatment,2026-11-28,True,returning,Hyderabad,referral,1 prior order,False,False,1,1,0,False,False,False
+3558,treatment,2026-11-28,True,returning,Mumbai,google_ads,0 prior orders,False,False,1,1,0,False,False,False
+3560,treatment,2026-11-28,True,returning,Mumbai,organic,0 prior orders,True,True,1,1,0,False,False,False
+3561,treatment,2026-11-28,True,returning,Pune,referral,1 prior order,True,False,0,0,0,False,False,False
+3562,treatment,2026-11-28,True,returning,Bengaluru,organic,0 prior orders,False,False,1,1,0,False,False,False
+3563,treatment,2026-11-28,True,returning,Pune,google_ads,0 prior orders,False,False,1,1,0,False,False,False
+3564,control,2026-11-28,True,returning,Bengaluru,meta_ads,0 prior orders,True,True,1,1,0,False,False,False
+3565,treatment,2026-11-28,True,returning,Pune,organic,1 prior order,True,True,1,1,0,False,False,False
+3567,treatment,2026-11-28,True,returning,Bengaluru,referral,1 prior order,False,False,0,0,0,False,False,False
+3568,control,2026-11-28,True,returning,Bengaluru,organic,1 prior order,True,True,1,1,0,False,False,False
+3569,treatment,2026-11-28,True,returning,Mumbai,meta_ads,0 prior orders,False,False,0,0,0,False,False,False
+3570,control,2026-11-28,True,returning,Mumbai,organic,0 prior orders,True,True,1,1,0,False,False,False
+3571,control,2026-11-28,True,returning,Bengaluru,organic,1 prior order,True,False,0,0,0,False,False,False
+3572,control,2026-11-28,True,returning,Pune,google_ads,0 prior orders,True,True,1,1,0,False,False,False
+3573,treatment,2026-11-28,True,returning,Bengaluru,meta_ads,0 prior orders,False,False,1,1,0,False,False,False

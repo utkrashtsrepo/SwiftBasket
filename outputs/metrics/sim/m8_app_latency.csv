@@ -1,0 +1,6 @@
+variant,endpoint,requests,p95_ms
+control,other,17145,19.36
+control,recommendations,5715,3.84
+not_assigned,other,6660,18.37
+treatment,other,16557,18.92
+treatment,recommendations,6549,12.85

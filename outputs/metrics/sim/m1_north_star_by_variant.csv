@@ -1,0 +1,3 @@
+variant,active_users,successful_orders,successful_orders_per_active_user
+control,4593,487,0.106
+treatment,4461,615,0.1379

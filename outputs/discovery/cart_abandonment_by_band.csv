@@ -1,0 +1,7 @@
+period,cart_band,checkouts,abandoned_pct,payment_failed_pct,order_created_pct,avg_fees
+1_pre_15_apr,1_below_199,5757,62.39,2.88,34.72,30.0
+1_pre_15_apr,2_199_to_398,2595,6.13,6.51,87.36,5.0
+1_pre_15_apr,3_399_plus,2738,6.65,6.57,86.78,0.0
+2_post_15_apr,1_below_199,7599,66.82,2.24,30.94,44.0
+2_post_15_apr,2_199_to_398,3512,12.13,5.78,82.09,19.0
+2_post_15_apr,3_399_plus,3489,6.82,6.65,86.53,0.0

@@ -1,0 +1,11 @@
+{
+  "data_label": "APP-GENERATED (scripted load check against the local API)",
+  "requests": 300,
+  "ranking_p50_ms": 1.3,
+  "ranking_p95_ms": 2.0,
+  "endpoint_p50_ms": 4.2,
+  "endpoint_p95_ms": 6.4,
+  "endpoint_p99_ms": 29.2,
+  "target_p95_ms": 150,
+  "passes": true
+}

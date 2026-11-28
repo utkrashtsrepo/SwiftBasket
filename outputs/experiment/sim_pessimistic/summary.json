@@ -1,0 +1,440 @@
+{
+  "schema": "sim_pessimistic",
+  "label": "SIMULATED-EXPERIMENT (pessimistic: effects x 0.25)",
+  "assigned": {
+    "control": 4593,
+    "treatment": 4461
+  },
+  "results": [
+    {
+      "metric": "Product-view-to-successful-order conversion (24h)",
+      "type": "primary",
+      "control": 0.16441207075962538,
+      "treatment": 0.16428322288106034,
+      "abs_diff": -0.00012884787856504154,
+      "ci_low": -0.01928640874945184,
+      "ci_high": 0.019028712992321756,
+      "rel_diff": -0.0007836886791202844,
+      "rel_ci_low": -0.11725977219580677,
+      "rel_ci_high": 0.11569239483756621,
+      "p_value": 0.9894825066501627,
+      "n_control": 2883,
+      "n_treatment": 2867,
+      "good_direction": "up"
+    },
+    {
+      "metric": "Successful orders per active user (North Star, 14-day)",
+      "type": "north_star",
+      "control": 0.10603091661223601,
+      "treatment": 0.10916834790405738,
+      "abs_diff": 0.0031374312918213687,
+      "ci_low": -0.009979053186292388,
+      "ci_high": 0.016253915769935123,
+      "rel_diff": 0.029589778076664366,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 0.6391992794375341,
+      "n_control": 4593,
+      "n_treatment": 4461,
+      "good_direction": "up"
+    },
+    {
+      "metric": "Converted users / all assigned users (ITT check)",
+      "type": "secondary",
+      "control": 0.10320052253429131,
+      "treatment": 0.10558170813718896,
+      "abs_diff": 0.0023811856028976564,
+      "ci_low": -0.010217451636071146,
+      "ci_high": 0.014979822841866459,
+      "rel_diff": 0.02307338707617919,
+      "rel_ci_low": -0.1003875129721859,
+      "rel_ci_high": 0.14653428712454428,
+      "p_value": 0.7110162932213531,
+      "n_control": 4593,
+      "n_treatment": 4461,
+      "good_direction": "up"
+    },
+    {
+      "metric": "Successful orders per buyer",
+      "type": "secondary",
+      "control": 1.0274261603375527,
+      "treatment": 1.023109243697479,
+      "abs_diff": -0.004316916640073831,
+      "ci_low": -0.02429700844740457,
+      "ci_high": 0.015663175167256908,
+      "rel_diff": -0.0042016806722689854,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 0.6719512262084497,
+      "n_control": 474,
+      "n_treatment": 476,
+      "good_direction": "up"
+    },
+    {
+      "metric": "Repeat buyers (2+ successful orders in window)",
+      "type": "secondary",
+      "control": 0.027426160337552744,
+      "treatment": 0.023109243697478993,
+      "abs_diff": -0.0043169166400737514,
+      "ci_low": -0.02427596181581688,
+      "ci_high": 0.01564212853566938,
+      "rel_diff": -0.15740142210730446,
+      "rel_ci_low": -0.8254209539316831,
+      "rel_ci_high": 0.5106181097170742,
+      "p_value": 0.6716005992107716,
+      "n_control": 474,
+      "n_treatment": 476,
+      "good_direction": "up"
+    },
+    {
+      "metric": "Returned 7+ days after assignment (retention)",
+      "type": "secondary",
+      "control": 0.11530893349075168,
+      "treatment": 0.12439222042139383,
+      "abs_diff": 0.009083286930642157,
+      "ci_low": -0.008909899869253498,
+      "ci_high": 0.02707647373053781,
+      "rel_diff": 0.07877348836437446,
+      "rel_ci_low": -0.08324155105138394,
+      "rel_ci_high": 0.24078852778013288,
+      "p_value": 0.32227151131398646,
+      "n_control": 2541,
+      "n_treatment": 2468,
+      "good_direction": "up"
+    },
+    {
+      "metric": "Cancellation / failed-order rate",
+      "type": "guardrail",
+      "control": 0.045098039215686274,
+      "treatment": 0.050682261208576995,
+      "abs_diff": 0.005584221992890721,
+      "ci_low": -0.020581719614788573,
+      "ci_high": 0.031750163600570015,
+      "rel_diff": 0.12382405288583774,
+      "rel_ci_low": -0.4914610142770961,
+      "rel_ci_high": 0.7391091200487716,
+      "p_value": 0.6758130637651509,
+      "n_control": 510,
+      "n_treatment": 513,
+      "good_direction": "flat"
+    },
+    {
+      "metric": "Average order value (Rs)",
+      "type": "guardrail",
+      "control": 396.6858316221766,
+      "treatment": 390.9815195071869,
+      "abs_diff": -5.704312114989705,
+      "ci_low": -38.98649976786524,
+      "ci_high": 27.57787553788583,
+      "rel_diff": -0.01437992401105663,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 0.736929068821611,
+      "n_control": 487,
+      "n_treatment": 487,
+      "good_direction": "flat"
+    },
+    {
+      "metric": "Product view rate (all assigned)",
+      "type": "check",
+      "control": 0.6276943174395819,
+      "treatment": 0.6426810132257341,
+      "abs_diff": 0.014986695786152193,
+      "ci_low": -0.004842699682614974,
+      "ci_high": 0.03481609125491936,
+      "rel_diff": 0.023875786939228937,
+      "rel_ci_low": -0.008092212860157145,
+      "rel_ci_high": 0.05584378673861502,
+      "p_value": 0.1386234116168843,
+      "n_control": 4593,
+      "n_treatment": 4461,
+      "good_direction": "n/a"
+    },
+    {
+      "metric": "Ordered in 28 days BEFORE the test (balance check)",
+      "type": "check",
+      "control": 0.037448290877422165,
+      "treatment": 0.04303967720242098,
+      "abs_diff": 0.005591386324998816,
+      "ci_low": -0.002508923050455719,
+      "ci_high": 0.013691695700453352,
+      "rel_diff": 0.14930951971348583,
+      "rel_ci_low": -0.08239586265919563,
+      "rel_ci_high": 0.3810149020861673,
+      "p_value": 0.1757116759450268,
+      "n_control": 4593,
+      "n_treatment": 4461,
+      "good_direction": "flat"
+    }
+  ],
+  "engagement": {
+    "home_click_through_rate": 0.020490303695572632,
+    "adoption_rate": 0.019726518717776285,
+    "lists_served": 6409,
+    "lists_failed": 0,
+    "users_served": 4461,
+    "users_who_added": 88
+  },
+  "latency": {
+    "control_other_p95_ms": 18.97,
+    "control_recommendations_p95_ms": 3.85,
+    "not_assigned_other_p95_ms": 18.84,
+    "treatment_other_p95_ms": 19.1,
+    "treatment_recommendations_p95_ms": 12.99
+  },
+  "quality": {
+    "srm": {
+      "control": 4593,
+      "treatment": 4461,
+      "treatment_share": 0.49271040424121937,
+      "chi2": 1.9244532803180914,
+      "p_value": 0.16536656356455792,
+      "srm_detected": false
+    },
+    "duplicate_event_rows": 4,
+    "duplicates_by_event": [
+      {
+        "event_name": "recommendation_clicked",
+        "duplicated_groups": 4,
+        "extra_rows": 4.0
+      }
+    ],
+    "missing_events": [
+      {
+        "check_name": "served list with no module_viewed event",
+        "problems": 64,
+        "checked": 6409
+      },
+      {
+        "check_name": "order with no order_placed event",
+        "problems": 0,
+        "checked": 1023
+      },
+      {
+        "check_name": "assigned user with no exposure event",
+        "problems": 0,
+        "checked": 9054
+      }
+    ],
+    "assignment_consistency": [
+      {
+        "check_name": "user with more than one assignment",
+        "problems": 0
+      },
+      {
+        "check_name": "exposure event variant differs from assignment",
+        "problems": 0
+      },
+      {
+        "check_name": "control user served a recommendation list",
+        "problems": 0
+      },
+      {
+        "check_name": "control user with recommendation events",
+        "problems": 0
+      },
+      {
+        "check_name": "exposure logged before assignment",
+        "problems": 0
+      }
+    ],
+    "tracking_errors": [
+      {
+        "check_name": "recommendation event without request_id",
+        "problems": 0
+      },
+      {
+        "check_name": "add_to_cart from a list without request_id",
+        "problems": 0
+      },
+      {
+        "check_name": "click whose request_id was never served",
+        "problems": 0
+      }
+    ]
+  },
+  "segments": [
+    {
+      "dimension": "user_type",
+      "segment": "new",
+      "viewers_control": 1448,
+      "viewers_treatment": 1422,
+      "control": 0.1664364640883978,
+      "treatment": 0.1589310829817159,
+      "abs_diff": -0.007505381106681891,
+      "ci_low": -0.034508430696222815,
+      "ci_high": 0.019497668482859033,
+      "rel_diff": -0.045094571960478745,
+      "p_value": 0.5859986215417878
+    },
+    {
+      "dimension": "user_type",
+      "segment": "returning",
+      "viewers_control": 1435,
+      "viewers_treatment": 1445,
+      "control": 0.16236933797909409,
+      "treatment": 0.1695501730103806,
+      "abs_diff": 0.0071808350312865254,
+      "ci_low": -0.019992695338835215,
+      "ci_high": 0.034354365401408266,
+      "rel_diff": 0.044225314463073664,
+      "p_value": 0.6045407669180847
+    },
+    {
+      "dimension": "order_history",
+      "segment": "0 prior orders",
+      "viewers_control": 2659,
+      "viewers_treatment": 2630,
+      "control": 0.16321925535915757,
+      "treatment": 0.15703422053231939,
+      "abs_diff": -0.006185034826838187,
+      "ci_low": -0.025950297137169915,
+      "ci_high": 0.01358022748349354,
+      "rel_diff": -0.037894026738623826,
+      "p_value": 0.5397134415179785
+    },
+    {
+      "dimension": "order_history",
+      "segment": "1 prior order",
+      "viewers_control": 212,
+      "viewers_treatment": 219,
+      "control": 0.18396226415094338,
+      "treatment": 0.2420091324200913,
+      "abs_diff": 0.05804686826914793,
+      "ci_low": -0.019010948123575386,
+      "ci_high": 0.13510468466187125,
+      "rel_diff": 0.31553682238613745,
+      "p_value": 0.14147346702825137
+    },
+    {
+      "dimension": "city",
+      "segment": "Bengaluru",
+      "viewers_control": 587,
+      "viewers_treatment": 609,
+      "control": 0.16695059625212946,
+      "treatment": 0.16912972085385877,
+      "abs_diff": 0.0021791246017293098,
+      "ci_low": -0.04020675438806762,
+      "ci_high": 0.04456500359152624,
+      "rel_diff": 0.013052511645052091,
+      "p_value": 0.9197451018845773
+    },
+    {
+      "dimension": "city",
+      "segment": "Delhi NCR",
+      "viewers_control": 587,
+      "viewers_treatment": 574,
+      "control": 0.18739352640545145,
+      "treatment": 0.17073170731707318,
+      "abs_diff": -0.01666181908837827,
+      "ci_low": -0.06075339556850965,
+      "ci_high": 0.027429757391753108,
+      "rel_diff": -0.08891352549889131,
+      "p_value": 0.45919279006757074
+    },
+    {
+      "dimension": "city",
+      "segment": "Hyderabad",
+      "viewers_control": 519,
+      "viewers_treatment": 536,
+      "control": 0.17341040462427745,
+      "treatment": 0.16417910447761194,
+      "abs_diff": -0.009231300146665511,
+      "ci_low": -0.05444657047182287,
+      "ci_high": 0.03598397017849185,
+      "rel_diff": -0.053233830845771116,
+      "p_value": 0.6889628633788054
+    },
+    {
+      "dimension": "city",
+      "segment": "Mumbai",
+      "viewers_control": 609,
+      "viewers_treatment": 542,
+      "control": 0.1412151067323481,
+      "treatment": 0.16605166051660517,
+      "abs_diff": 0.02483655378425706,
+      "ci_low": -0.01695393709277368,
+      "ci_high": 0.0666270446612878,
+      "rel_diff": 0.17587745644898314,
+      "p_value": 0.24255098581919832
+    },
+    {
+      "dimension": "city",
+      "segment": "Pune",
+      "viewers_control": 581,
+      "viewers_treatment": 606,
+      "control": 0.1549053356282272,
+      "treatment": 0.15181518151815182,
+      "abs_diff": -0.003090154110075377,
+      "ci_low": -0.04410003885538957,
+      "ci_high": 0.03791973063523882,
+      "rel_diff": -0.019948661532819933,
+      "p_value": 0.8825713028661102
+    },
+    {
+      "dimension": "channel",
+      "segment": "affiliate",
+      "viewers_control": 214,
+      "viewers_treatment": 221,
+      "control": 0.14485981308411214,
+      "treatment": 0.13574660633484162,
+      "abs_diff": -0.00911320674927052,
+      "ci_low": -0.07440426823779378,
+      "ci_high": 0.05617785473925274,
+      "rel_diff": -0.06291052401109326,
+      "p_value": 0.7843426103944193
+    },
+    {
+      "dimension": "channel",
+      "segment": "google_ads",
+      "viewers_control": 577,
+      "viewers_treatment": 602,
+      "control": 0.1611785095320624,
+      "treatment": 0.1611295681063123,
+      "abs_diff": -4.894142575009863e-05,
+      "ci_low": -0.04203268021252045,
+      "ci_high": 0.04193479736102025,
+      "rel_diff": -0.0003036473404065259,
+      "p_value": 0.9981770094848108
+    },
+    {
+      "dimension": "channel",
+      "segment": "meta_ads",
+      "viewers_control": 808,
+      "viewers_treatment": 766,
+      "control": 0.12623762376237624,
+      "treatment": 0.13185378590078328,
+      "abs_diff": 0.005616162138407044,
+      "ci_low": -0.027526851769174243,
+      "ci_high": 0.03875917604598833,
+      "rel_diff": 0.04448881380228325,
+      "p_value": 0.7396829710915669
+    },
+    {
+      "dimension": "channel",
+      "segment": "organic",
+      "viewers_control": 897,
+      "viewers_treatment": 884,
+      "control": 0.18171683389074694,
+      "treatment": 0.20135746606334842,
+      "abs_diff": 0.01964063217260148,
+      "ci_low": -0.01690546507251354,
+      "ci_high": 0.0561867294177165,
+      "rel_diff": 0.1080837242872609,
+      "p_value": 0.2922043452920542
+    },
+    {
+      "dimension": "channel",
+      "segment": "referral",
+      "viewers_control": 387,
+      "viewers_treatment": 394,
+      "control": 0.21963824289405684,
+      "treatment": 0.1649746192893401,
+      "abs_diff": -0.05466362360471674,
+      "ci_low": -0.10984023440463692,
+      "ci_high": 0.0005129871952034293,
+      "rel_diff": -0.24888026276500447,
+      "p_value": 0.052507095919395175
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+check_name,problems
+recommendation event without request_id,0
+add_to_cart from a list without request_id,0
+click whose request_id was never served,0

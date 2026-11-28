@@ -1,0 +1,52 @@
+# SIMULATED EXPERIMENT — input assumptions for smart_recs_v1
+#
+# These numbers were fixed BEFORE the simulation was run and were not tuned afterwards.
+# They are guesses, not measurements. The simulation result can only tell us what the
+# analysis would show IF users reacted this way. It cannot tell us how real users react.
+#
+# How the simulation works (see experimentation/simulate_experiment.py):
+#   - Real historical traffic from 18-31 Jul 2026 is replayed as the 14-day experiment window
+#     (shifted by 21 days to 8-21 Aug 2026).
+#   - Every user is split with the SAME hash function the app uses (app/backend/experiments.py).
+#   - Control sessions are replayed exactly as they happened.
+#   - Treatment sessions are replayed too, and then the effects below are added on top.
+#   - Recommended items come from the real rules-v1 ranking code.
+
+seed: 2026
+experiment_id: smart_recs_v1
+history_window_start: "2026-07-18"
+history_window_end: "2026-08-01"       # exclusive
+shift_days: 21                         # 18 Jul -> 8 Aug
+
+home_module:
+  click_through_rate_week1: 0.08       # share of Home list views with a click
+  week2_ctr_multiplier: 0.75           # novelty wears off in week 2
+  click_rank_weighting: inverse_rank   # rank 1 is clicked most
+  clicked_item_add_to_cart: 0.43       # same as the normal view-to-cart rate (no "better than organic" assumed)
+  direct_add_rate: 0.02                # share of list views where the user taps Add without opening the item
+
+cart_module:
+  blocked_cart_rescue_rate: 0.25       # carts below Rs 99: share that add a suggested item that gets past Rs 99
+  small_cart_addon_rate: 0.10          # carts Rs 99-398: share that add one suggested item
+
+downstream:                            # used only for carts and orders the treatment newly creates
+  cart_to_checkout: 0.636              # historical session-level rate
+  order_created_by_band:               # historical rates by cart value
+    below_99: 0.0
+    99_to_198: 0.813
+    199_to_398: 0.843
+    399_plus: 0.866
+  delivered_given_created: 0.934       # historical
+
+guardrail_effects:
+  cancellation_uplift_for_orders_with_rec_items: 0.01   # +1 pt cancellation on orders that contain a suggested item
+
+latency_ms:                            # sampled from a log-normal, calibrated to the local load check
+  recommendations_median: 4.0
+  recommendations_sigma: 0.6
+  other_api_median: 6.0
+  other_api_sigma: 0.7
+
+tracking_noise:                        # realistic data problems, so the quality checks have something to find
+  duplicate_click_event_rate: 0.02     # client retries send the same click event twice
+  missing_module_view_event_rate: 0.01 # module view event lost (app closed before it was sent)

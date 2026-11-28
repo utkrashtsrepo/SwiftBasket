@@ -1,0 +1,5 @@
+retention_day,eligible_users,retained_users,retention_pct
+D1,80000,8451,10.56
+D7,80000,7355,9.19
+D14,77357,5873,7.59
+D30,71154,4278,6.01

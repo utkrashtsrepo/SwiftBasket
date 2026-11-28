@@ -1,0 +1,4 @@
+order_history,sessions,share_of_sessions_pct,open_to_view_pct,view_to_cart_pct,cart_to_checkout_pct,checkout_to_success_pct,session_conversion_pct
+0 prior orders (new),148588,92.02,57.5,42.33,62.8,54.04,8.26
+1 prior order,11911,7.38,63.5,51.38,70.43,55.28,12.7
+2+ prior orders,972,0.6,68.62,52.62,68.95,53.72,13.37

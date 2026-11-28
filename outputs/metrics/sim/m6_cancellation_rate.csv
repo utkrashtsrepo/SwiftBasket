@@ -1,0 +1,3 @@
+variant,orders,not_delivered,cancellation_rate
+control,510,23,0.0451
+treatment,647,32,0.0495

@@ -1,0 +1,53 @@
+{
+  "data_label": "HISTORICAL-SYNTHETIC baseline",
+  "baseline_window": "18-31 Jul 2026",
+  "baseline_conversion": 0.16053,
+  "baseline_previous_window": 0.16016,
+  "viewers_in_14_days": 5706,
+  "users_per_arm_in_14_days": 2853,
+  "alpha": 0.05,
+  "power": 0.8,
+  "test": "two-sided two-proportion z-test",
+  "mde_relative_at_14_days": 0.1754,
+  "mde_absolute_pts_at_14_days": 2.82,
+  "decision_bar_relative_mde": 0.1,
+  "users_per_arm_for_decision_bar": 8536,
+  "days_needed_for_decision_bar": 48,
+  "power_curve": [
+    {
+      "relative_mde": 0.05,
+      "absolute_mde_pts": 0.8,
+      "users_per_arm": 33495,
+      "total_users": 66990,
+      "days_needed_est": 193
+    },
+    {
+      "relative_mde": 0.1,
+      "absolute_mde_pts": 1.61,
+      "users_per_arm": 8536,
+      "total_users": 17072,
+      "days_needed_est": 48
+    },
+    {
+      "relative_mde": 0.15,
+      "absolute_mde_pts": 2.41,
+      "users_per_arm": 3865,
+      "total_users": 7730,
+      "days_needed_est": 21
+    },
+    {
+      "relative_mde": 0.2,
+      "absolute_mde_pts": 3.21,
+      "users_per_arm": 2214,
+      "total_users": 4428,
+      "days_needed_est": 11
+    },
+    {
+      "relative_mde": 0.3,
+      "absolute_mde_pts": 4.82,
+      "users_per_arm": 1018,
+      "total_users": 2036,
+      "days_needed_est": 5
+    }
+  ]
+}

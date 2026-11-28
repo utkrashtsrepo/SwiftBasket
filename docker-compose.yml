@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: swiftbasket
+      POSTGRES_PASSWORD: swiftbasket
+      POSTGRES_DB: swiftbasket
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U swiftbasket"]
+      interval: 3s
+      retries: 20
+
+  app:
+    build: .
+    environment:
+      SWIFTBASKET_DB_URL: postgresql://swiftbasket:swiftbasket@db:5432/swiftbasket
+      SWIFTBASKET_ADMIN_TOKEN: local-admin
+      SWIFTBASKET_ALLOW_FAULTS: "1"   # lets you demo the error state with ?fail=1
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data/generated:/srv/data/generated
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

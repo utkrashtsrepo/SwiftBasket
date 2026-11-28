@@ -1,0 +1,7 @@
+.venv
+**/node_modules
+app/frontend/dist
+data/generated
+**/__pycache__
+.git
+outputs

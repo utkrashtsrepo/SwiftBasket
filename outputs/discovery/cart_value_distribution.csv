@@ -1,0 +1,5 @@
+cart_band,checkouts,share_of_checkouts_pct,order_created_pct,abandoned_checkouts,share_of_all_abandonment_pct,avg_subtotal,avg_items
+0_below_99_minimum,8005,31.16,0.0,8005,82.74,52.33,1.27
+1_99_to_198,5351,20.83,81.29,665,6.87,146.43,1.83
+2_199_to_398,6107,23.77,84.33,585,6.05,287.73,2.27
+3_399_plus,6227,24.24,86.64,420,4.34,681.14,2.9

@@ -1,0 +1,6 @@
+variant,endpoint,requests,p50_ms,p95_ms,p99_ms,error_rate_pct
+control,other,17145,5.96,18.72,30.55,0.0
+control,recommendations,5715,2.01,3.88,5.04,0.0
+not_assigned,other,6660,5.94,19.44,31.03,0.0
+treatment,other,16557,5.97,18.77,30.11,0.0
+treatment,recommendations,6357,6.0,12.67,18.19,0.0

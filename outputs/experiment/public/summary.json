@@ -1,0 +1,261 @@
+{
+  "schema": "public",
+  "label": "APP-GENERATED (local app usage)",
+  "assigned": {
+    "control": 6,
+    "treatment": 78
+  },
+  "results": [
+    {
+      "metric": "Product-view-to-successful-order conversion (24h)",
+      "type": "primary",
+      "control": 0.8333333333333334,
+      "treatment": 0.8,
+      "abs_diff": -0.033333333333333326,
+      "ci_low": -0.4936042754409685,
+      "ci_high": 0.42693760877430187,
+      "rel_diff": -0.03999999999999999,
+      "rel_ci_low": -0.5831611523565624,
+      "rel_ci_high": 0.5031611523565623,
+      "p_value": 0.8865075245848408,
+      "n_control": 6.0,
+      "n_treatment": 5.0,
+      "good_direction": "up",
+      "note": null
+    },
+    {
+      "metric": "Successful orders per active user (North Star, 14-day)",
+      "type": "north_star",
+      "control": 0.8333333333333334,
+      "treatment": 0.1794871794871795,
+      "abs_diff": -0.6538461538461539,
+      "ci_low": -0.9915656084986693,
+      "ci_high": -0.3161266991936385,
+      "rel_diff": -0.7846153846153846,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 0.00014787342978261897,
+      "n_control": 6.0,
+      "n_treatment": 78.0,
+      "good_direction": "up",
+      "note": null
+    },
+    {
+      "metric": "Converted users / all assigned users (ITT check)",
+      "type": "secondary",
+      "control": 0.8333333333333334,
+      "treatment": 0.05128205128205128,
+      "abs_diff": -0.782051282051282,
+      "ci_low": -1.0842412110264998,
+      "ci_high": -0.4798613530760643,
+      "rel_diff": -0.9384615384615385,
+      "rel_ci_low": -1.0011934688710473,
+      "rel_ci_high": -0.8757296080520296,
+      "p_value": 2.3983377506198167e-09,
+      "n_control": 6.0,
+      "n_treatment": 78.0,
+      "good_direction": "up",
+      "note": null
+    },
+    {
+      "metric": "Successful orders per buyer",
+      "type": "secondary",
+      "control": 1.0,
+      "treatment": 1.0,
+      "abs_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "rel_diff": 0.0,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 1.0,
+      "n_control": 5.0,
+      "n_treatment": 14.0,
+      "good_direction": "up",
+      "note": null
+    },
+    {
+      "metric": "Repeat buyers (2+ successful orders in window)",
+      "type": "secondary",
+      "control": 0.0,
+      "treatment": 0.0,
+      "abs_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "rel_diff": null,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 1.0,
+      "n_control": 5.0,
+      "n_treatment": 14.0,
+      "good_direction": "up",
+      "note": null
+    },
+    {
+      "metric": "Returned 7+ days after assignment (retention)",
+      "type": "secondary",
+      "control": null,
+      "treatment": null,
+      "abs_diff": null,
+      "ci_low": null,
+      "ci_high": null,
+      "rel_diff": null,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": null,
+      "n_control": null,
+      "n_treatment": null,
+      "good_direction": null,
+      "note": "no data"
+    },
+    {
+      "metric": "Cancellation / failed-order rate",
+      "type": "guardrail",
+      "control": 0.0,
+      "treatment": 0.0,
+      "abs_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "rel_diff": null,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 1.0,
+      "n_control": 5.0,
+      "n_treatment": 14.0,
+      "good_direction": "flat",
+      "note": null
+    },
+    {
+      "metric": "Average order value (Rs)",
+      "type": "guardrail",
+      "control": 216.0,
+      "treatment": 228.92857142857142,
+      "abs_diff": 12.928571428571416,
+      "ci_low": -98.24198123758987,
+      "ci_high": 124.0991240947327,
+      "rel_diff": 0.0598544973544973,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 0.819697650734988,
+      "n_control": 5.0,
+      "n_treatment": 14.0,
+      "good_direction": "flat",
+      "note": null
+    },
+    {
+      "metric": "Product view rate (all assigned)",
+      "type": "check",
+      "control": 1.0,
+      "treatment": 0.0641025641025641,
+      "abs_diff": -0.9358974358974359,
+      "ci_low": -0.9902540778738345,
+      "ci_high": -0.8815407939210373,
+      "rel_diff": -0.9358974358974359,
+      "rel_ci_low": -0.9902540778738345,
+      "rel_ci_high": -0.8815407939210373,
+      "p_value": 5.81694692414203e-11,
+      "n_control": 6.0,
+      "n_treatment": 78.0,
+      "good_direction": "n/a",
+      "note": null
+    },
+    {
+      "metric": "Ordered in 28 days BEFORE the test (balance check)",
+      "type": "check",
+      "control": 0.0,
+      "treatment": 0.0,
+      "abs_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "rel_diff": null,
+      "rel_ci_low": null,
+      "rel_ci_high": null,
+      "p_value": 1.0,
+      "n_control": 6.0,
+      "n_treatment": 78.0,
+      "good_direction": "flat",
+      "note": null
+    }
+  ],
+  "engagement": {
+    "home_click_through_rate": 0.0,
+    "adoption_rate": 0.19230769230769232,
+    "lists_served": 382,
+    "lists_failed": 2,
+    "users_served": 78,
+    "users_who_added": 15
+  },
+  "latency": {
+    "control_other_p95_ms": 34.58,
+    "control_recommendations_p95_ms": 31.15,
+    "not_assigned_other_p95_ms": 625.36,
+    "treatment_other_p95_ms": 41.2,
+    "treatment_recommendations_p95_ms": 45.47
+  },
+  "quality": {
+    "srm": {
+      "control": 6,
+      "treatment": 78,
+      "treatment_share": 0.9285714285714286,
+      "chi2": 61.714285714285715,
+      "p_value": 3.970889003937266e-15,
+      "srm_detected": true
+    },
+    "duplicate_event_rows": 0,
+    "duplicates_by_event": [],
+    "missing_events": [
+      {
+        "check_name": "served list with no module_viewed event",
+        "problems": 303,
+        "checked": 380
+      },
+      {
+        "check_name": "order with no order_placed event",
+        "problems": 0,
+        "checked": 19
+      },
+      {
+        "check_name": "assigned user with no exposure event",
+        "problems": 0,
+        "checked": 84
+      }
+    ],
+    "assignment_consistency": [
+      {
+        "check_name": "user with more than one assignment",
+        "problems": 0
+      },
+      {
+        "check_name": "exposure event variant differs from assignment",
+        "problems": 0
+      },
+      {
+        "check_name": "control user served a recommendation list",
+        "problems": 0
+      },
+      {
+        "check_name": "control user with recommendation events",
+        "problems": 0
+      },
+      {
+        "check_name": "exposure logged before assignment",
+        "problems": 0
+      }
+    ],
+    "tracking_errors": [
+      {
+        "check_name": "recommendation event without request_id",
+        "problems": 0
+      },
+      {
+        "check_name": "add_to_cart from a list without request_id",
+        "problems": 0
+      },
+      {
+        "check_name": "click whose request_id was never served",
+        "problems": 0
+      }
+    ]
+  },
+  "segments": []
+}

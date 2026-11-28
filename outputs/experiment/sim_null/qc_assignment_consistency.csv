@@ -1,0 +1,6 @@
+check_name,problems
+user with more than one assignment,0
+exposure event variant differs from assignment,0
+control user served a recommendation list,0
+control user with recommendation events,0
+exposure logged before assignment,0

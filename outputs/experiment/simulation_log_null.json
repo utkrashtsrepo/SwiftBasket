@@ -1,0 +1,24 @@
+{
+  "data_label": "SIMULATED-EXPERIMENT (not real user behaviour)",
+  "scenario": "null",
+  "effect_scale": 0.0,
+  "schema": "sim_null",
+  "experiment_id": "smart_recs_v1",
+  "window": [
+    "2026-08-08",
+    "2026-08-21"
+  ],
+  "replayed_history_window": [
+    "2026-07-18",
+    "2026-08-01"
+  ],
+  "assigned_users": 9054,
+  "assigned_by_variant": {
+    "control": 4593,
+    "treatment": 4461
+  },
+  "injected_effects_log": {
+    "module_view_events_dropped": 68
+  },
+  "note": "injected_effects_log is the ground truth of what the simulation changed. The analysis never reads it. Compare it with the analysis to check the analysis finds what was injected."
+}

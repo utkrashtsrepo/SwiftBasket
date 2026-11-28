@@ -1,0 +1,6 @@
+step_no,stage,users,users_lost,step_conversion_pct,drop_off_pct,overall_conversion_pct
+1,app_open,66813,,,,100.0
+2,product_view,43529,23284.0,65.15,34.85,65.15
+3,add_to_cart,20207,23322.0,46.42,53.58,30.24
+4,checkout_started,12972,7235.0,64.2,35.8,19.42
+5,successful_order,7226,5746.0,55.7,44.3,10.82

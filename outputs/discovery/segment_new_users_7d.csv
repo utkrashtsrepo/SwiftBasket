@@ -1,0 +1,19 @@
+dimension,segment,users,product_view_rate_pct,view_to_cart_pct,conversion_7d_pct
+acquisition_channel,organic,20248,67.82,50.77,12.75
+acquisition_channel,referral,9648,67.46,48.04,12.44
+acquisition_channel,google_ads,14985,64.74,46.26,10.32
+acquisition_channel,affiliate,5868,64.67,43.93,10.05
+acquisition_channel,meta_ads,16064,60.94,40.38,8.14
+all,all_new_users,66813,65.15,46.42,10.82
+city,Bengaluru,13269,65.31,46.77,11.3
+city,Pune,13379,65.17,47.09,11.24
+city,Delhi NCR,13466,65.84,45.87,10.72
+city,Mumbai,13400,64.69,46.55,10.43
+city,Hyderabad,13299,64.73,45.84,10.39
+cohort_period,pre_15_apr,32870,65.66,46.49,11.26
+cohort_period,post_15_apr,33943,64.66,46.35,10.39
+device_tier,mid,29196,65.33,46.34,10.88
+device_tier,low,18672,64.89,46.52,10.85
+device_tier,high,18945,65.13,46.45,10.68
+platform,iOS,14838,65.29,46.51,10.82
+platform,Android,51975,65.11,46.4,10.81

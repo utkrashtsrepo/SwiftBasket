@@ -272,7 +272,7 @@ def build() -> Path:
 </style></head>
 <body class="viz-root"><div class="wrap">
 <h1>SwiftBasket — Smart Product Recommendations</h1>
-<p class="sub">Product discovery → experiment → decision. Author: Neha. Hover any chart for exact values.</p>
+<p class="sub">Product discovery → experiment → decision. Author: Utkrasht. Hover any chart for exact values.</p>
 <div class="labels"><span>Historical-synthetic: seed-42 generator, Jan–Aug 2026</span><span>Simulated experiment: dashed outlines, 8–21 Aug 2026</span><span>No real company data</span></div>
 <div class="banner"><b>Read this first.</b> Every user, order and event here is synthetic. Experiment results come from a simulation whose effect sizes were
 assumed in advance (<code>experimentation/simulation_assumptions.yaml</code>). They show what the analysis would conclude <i>if</i> users behaved that way. They are not evidence of how real users behave.</div>
